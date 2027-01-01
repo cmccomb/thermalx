@@ -2,6 +2,8 @@
 
 Steady and transient analysis of lumped thermal networks in Rust.
 
+Part of the [EngX solver suite](https://github.com/cmccomb/engx).
+
 Rust **1.87+**.
 
 ## Quick start
