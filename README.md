@@ -8,7 +8,7 @@ Rust **1.87+**.
 
 ```toml
 [dependencies]
-thermalx = { git = "https://github.com/cmccomb/thermalx" }
+thermalx = "0.1"
 ```
 
 ```rust
